@@ -7,6 +7,7 @@
  * @flow
  */
 
+ // This is a real useful comment
 // Keep in sync with ReactServerConsoleConfig
 const badgeFormat = '%c%s%c';
 // Same badge styling as DevTools.
